@@ -206,12 +206,12 @@ Copyright (c) 1992-2004 China Motion IT Ltd. All rights reserved.
 旧 bundle（2026-12-07，含明文口令的历史）已隔离至 `E:\Code\.ebms_backup_20261208\`，
 以下为脱敏后重新生成的上传文件包：
 
-| 文件 | 用途 | SHA-256 |
-|---|---|---|
-| `dist/CM_eBMS.bundle` | 完整 Git 仓库（单提交，含 refs/heads/main 与 HEAD） | `9e11d6d0f5e27d317ed0ad3e71f42db5fef951ac335c9d439a1b524f93862e6c` |
-| `dist/CM_eBMS_source.zip` | 源码上传包（2,846 个入库文件，不含 .git / snap / dist / reports） | `f360b5d859b9df8e9df10883280417cc2fbbea823b3e2123822a3e8ac8d70c87` |
+| 文件 | 用途 |
+|---|---|
+| `dist/CM_eBMS.bundle` | 完整 Git 仓库（含全部提交、refs/heads/main 与 HEAD） |
+| `dist/CM_eBMS_source.zip` | 源码上传包（2,846 个入库文件，不含 .git / snap / dist / reports） |
 
-校验清单见 `dist/CHECKSUMS.md`，单文件校验见同目录 `.sha256`。
+SHA-256 与提交号见 `dist/CHECKSUMS.md`（每次重新打包后刷新），单文件校验见同目录 `.sha256`。
 
 - 恢复仓库：`git clone dist/CM_eBMS.bundle <目录>`；`git bundle verify` 通过并已实测克隆还原
   （1 提交 / 2,846 文件 / 版权 2655/2655 / 凭据核验 `verified=5 problems=0` / 明文 0）。
