@@ -2,6 +2,27 @@
 
 本文件记录**归档仓库自身**的整理变更。业务系统演进依据见 `README.md`。
 
+## [2026-12-08] — 生成完整 Git 上传文件包
+
+### Added
+
+- 重新生成 `dist/CM_eBMS.bundle`（11.5 MiB，单提交 `2280969`，完整历史）与
+  `dist/CM_eBMS.bundle.sha256`。
+- 新增 `dist/CM_eBMS_source.zip`（15.0 MiB，2,846 个入库文件，不含 .git / snap / dist / reports）
+  与 `dist/CM_eBMS_source.zip.sha256`，供网页上传。
+- 新增 `dist/CHECKSUMS.md` 汇总文件 SHA-256、提交号与文件数。
+
+### Removed
+
+- 旧 bundle（2026-12-07，含明文口令的历史）及其校验文件隔离至
+  `E:\Code\.ebms_backup_20261208\*.STALE_20261207`。
+
+### Verified
+
+- `git bundle verify` 通过；克隆还原后 1 提交 / 2,846 文件 / 工作树干净；
+  版权 2655/2655、凭据核验 `verified=5 problems=0`、明文 0。
+- zip `testzip()` 无损坏，解压 2,846 文件，抽查 `CMC.ini` 为占位符。
+
 ## [2026-12-08] — 历史明文凭据脱敏
 
 ### Changed
